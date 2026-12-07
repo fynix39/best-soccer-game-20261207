@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piala RT 07 — The Village Cup</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #052e16;
+    min-height: 100%;
+    font-family: Verdana, Geneva, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    box-sizing: border-box;
+  }
+  #game {
+    width: min(1280px, 96vw);
+    height: auto;
+    image-rendering: auto;
+    border: 3px solid #14532d;
+    border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+    background: #14532d;
+    cursor: pointer;
+  }
+  .foot {
+    color: #bbf7d0;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.5;
+    max-width: 1280px;
+  }
+  .foot b { color: #fde047; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div class="foot">
+  <b>PIALA RT 07</b> — the village cup. Win three rounds to lift the trophy.
+  Move with <b>WASD / arrows</b>, <b>J</b> pass, hold <b>K</b> to charge a shot,
+  <b>Space</b> switch player, <b>Shift</b> sprint, <b>P</b> pause, <b>M</b> mute.
+  Everything is drawn and sounded in code — no network, no files fetched.
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
